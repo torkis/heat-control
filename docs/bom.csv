@@ -1,0 +1,44 @@
+designator,qty,value,package,note_en,note_hu
+C1,1,100 nF,0805,12 V output of IC4,IC4 12V-os kimenete
+C2,1,330 nF,1206,Input of IC4 (VIN),IC4 bemenete (VIN)
+C3,1,22 µF / 16 V,1210,"PWM RC filter of the 0-10 V output, with R9","A 0-10V-os kimenet PWM RC szűrője, R9-cel"
+C4,1,10 µF,0805,VCC (3.3 V) filtering,VCC (3.3V) szűrés
+C5,1,100 nF,0805,VCC decoupling,VCC hidegítés
+C6,1,100 nF,0805,"EN reset delay, with R11","EN reset késleltetés, R11-gyel"
+"D1, D2, D3, D4",4,1N4148 (MMSD4148),SOD-123,OpenTherm bridge rectifier: the bus is polarity-independent,OpenTherm hídegyenirányító: a busz polaritásfüggetlen
+D5,1,BZV55-B4V7,MiniMELF (SOD-80),OpenTherm: sets the bus voltage levels and the receive threshold,OpenTherm: a busz feszültségszintjei és a vételi küszöb
+D6,1,BZV55-B15,MiniMELF (SOD-80),OpenTherm: sets the bus voltage levels and the receive threshold,OpenTherm: a busz feszültségszintjei és a vételi küszöb
+D7,1,BZV55-B4V3,MiniMELF (SOD-80),OpenTherm: sets the bus voltage levels and the receive threshold,OpenTherm: a busz feszültségszintjei és a vételi küszöb
+"D8, D9, D10, D11",4,S1M,SMA,Relay coil freewheeling diodes,Relétekercs szabadonfutó diódák
+D12,1,S1M,SMA,Reverse polarity protection (series),Fordított polaritás elleni védelem (soros)
+IC2,1,PC817 (FOD817D),SMD-4 (DIP-4 gull wing),OpenTherm transmit (GPIO6): switches T1,OpenTherm adás (GPIO6): a T1-et kapcsolja
+IC3,1,PC817 (FOD817D),SMD-4 (DIP-4 gull wing),OpenTherm receive (GPIO7): detects the bus current,OpenTherm vétel (GPIO7): a busz áramát érzékeli
+IC4,1,L78L12,SOT-89,12 V supply of the LM358 from VIN,Az LM358 12V-os tápja a VIN-ből
+IC5,1,LM358AD,SOIC-8,0-10 V output amplifier (IC5B unused),0-10V-os kimeneti erősítő (IC5B nincs használva)
+J1,1,Pin header 1×10,2.54 mm,"EXT: 1 GND, 2 BOOT (IO0), 3 IO35, 4 IO39, 5 IO40, 6 IO41, 7 IO42, 8 RXD, 9 TXD, 10 VCC","EXT: 1 GND, 2 BOOT (IO0), 3 IO35, 4 IO39, 5 IO40, 6 IO41, 7 IO42, 8 RXD, 9 TXD, 10 VCC"
+J2,1,Pin header 1×2,2.54 mm,RST: short to reset the ESP,RST: rövidzárral reseteli az ESP-t
+J5,1,Pin header 1×2,2.54 mm,Test point for the two OpenTherm signals,Tesztpont a két OpenTherm jelhez
+"K1, K2, K3, K4",4,Omron G5NB-1A-E-DC24,THT,"Relays, 24 V coil from VIN","Relék, 24V-os tekercs a VIN-ről"
+LD1,1,LED red (Kingbright KPH-1608SURCK),0603,Status LED (GPIO16),Állapot LED (GPIO16)
+P1,1,Terminal block 2-pin,5.08 mm (KF142R),"VIN input: 1 −, 2 +","VIN bemenet: 1 −, 2 +"
+"P2, P3, P4, P5",4,Terminal block 2-pin,5.08 mm (KF142R),Potential-free relay contacts (NO + COM) of K1-K4,K1-K4 potenciálmentes relékontaktusai (NO + COM)
+P6,1,Terminal block 2-pin,5.08 mm (KF142R),OpenTherm bus to the boiler,OpenTherm busz a kazán felé
+P7,1,Terminal block 2-pin,5.08 mm (KF142R),"0-10 V output: 1 out, 2 GND","0-10V kimenet: 1 kimenet, 2 GND"
+P8,1,Terminal block 3-pin,5.08 mm (KF142R),"1-Wire: 1 VCC, 2 data (GPIO5), 3 GND","1-Wire: 1 VCC, 2 adat (GPIO5), 3 GND"
+"Q1, Q2, Q3, Q4",4,BC817,SOT-23,Relay drivers,Relémeghajtók
+R1,1,330 Ω 1%,0805,"OpenTherm transmit: T1 base circuit, switched by IC2","OpenTherm adás: T1 bázisköre, IC2 kapcsolja"
+R2,1,220 Ω 1%,0805,OpenTherm transmit: T1 bus load,OpenTherm adás: T1 buszterhelése
+R3,1,100 Ω 1%,0805,OpenTherm transmit: T1 bus load,OpenTherm adás: T1 buszterhelése
+R4,1,330 Ω 1%,0805,IC2 LED series resistor,IC2 LED soros ellenállás
+R5,1,1.5 kΩ 1%,0805,IC3 output pull-down (ESP side),IC3 kimenet lehúzó (ESP oldal)
+"R6, R7",2,10 kΩ 1%,0805,Amplifier feedback (gain 3: 3.3 V PWM → ~10 V),Erősítő visszacsatolás (3-szoros erősítés: 3.3V PWM → ~10V)
+R8,1,10 kΩ 1%,0805,Amplifier gain resistor to GND,Erősítő GND felé eső ellenállása
+R9,1,10 kΩ 1%,0805,"PWM RC filter, with C3","PWM RC szűrő, C3-mal"
+R10,1,10 kΩ 1%,0805,PWM pin pull-down,PWM láb lehúzó
+R11,1,10 kΩ 1%,0805,EN pull-up,EN felhúzó
+R12,1,2 kΩ 1%,0805,LED series resistor,LED soros ellenállás
+R13,1,4.7 kΩ 1%,0805,1-Wire pull-up,1-Wire felhúzó
+"R14, R15, R16, R17",4,1 kΩ 1%,0805,Relay driver base resistors,Relémeghajtó bázisellenállások
+T1,1,BC857B,SOT-23,OpenTherm transmit: pulls the bus voltage to the low level,OpenTherm adás: lehúzza a busz feszültségét az alacsony szintre
+U1,1,MP1584EN module,Module,3.3 V supply. On an adjustable module replace the trimmer with 47 k ∥ 56 k. Set and check the output voltage before fitting!,3.3V táp. Állítható modulnál a trimmer helyére 47k ∥ 56k kell. A kimeneti feszültséget beültetés előtt be kell állítani és ellenőrizni!
+U2,1,ESP32-S3-WROOM-1-N4,Module,4 MB flash is enough; larger modules also fit (set flash_size),"4 MB flash elég, nagyobb modul is jó (flash_size beállítása)"
